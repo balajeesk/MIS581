@@ -1,4 +1,4 @@
-proc reg data=WORK.Orders alpha=0.95 plots(only)=(diagnostics residuals 
+proc reg data=WORK.Orders alpha=0.05 plots(only)=(diagnostics residuals 
 		fitplot observedbypredicted);
 	model Net_Sale=Order_ID /P CLI;
 	run;
